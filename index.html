@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Kuya Owen!</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    color:white;
+    overflow-x:hidden;
+}
+
+/* CONTAINER */
+.container{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px 10px;
+}
+
+/* TITLE */
+h1{
+    font-size:65px;
+    margin-bottom:18px;
+    text-shadow:0 0 20px rgba(255,255,255,0.25);
+}
+
+/* MESSAGE */
+.message{
+    max-width:950px;
+    font-size:22px;
+    line-height:1.8;
+    margin-bottom:35px;
+    opacity:0.95;
+}
+
+/* VIDEO BOX */
+.video-box{
+    width:100%;
+    max-width:1400px;
+    border-radius:28px;
+    overflow:hidden;
+    background:black;
+    box-shadow:0 0 45px rgba(255,255,255,0.12);
+}
+
+/* IFRAME WRAPPER */
+.video-wrapper{
+    position:relative;
+    width:100%;
+    aspect-ratio:16/9;
+    height: 500px
+}
+
+.video-wrapper iframe{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    border:none;
+}
+
+/* FOOTER */
+.footer{
+    margin-top:30px;
+    font-size:20px;
+    opacity:0.85;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+
+    h1{
+        font-size:38px;
+    }
+
+    .message{
+        font-size:16px;
+        line-height:1.6;
+        padding:0 5px;
+    }
+
+    .video-box{
+        border-radius:18px;
+    }
+
+    .footer{
+        font-size:14px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🎉 Happy Birthday Kuya Owen! 🎂</h1>
+
+    <div class="message">
+        Even from different places, everyone took a moment to send their birthday wishes to you.
+        Thank you for being an inspiring President and for guiding us with kindness,
+        leadership, and dedication. Wishing you happiness, blessings, success,
+        and unforgettable memories on your special day.
+    </div>
+
+    <!-- VIDEO -->
+    <div class="video-box">
+        <div class="video-wrapper">
+            <iframe 
+                src="https://drive.google.com/file/d/1AMO7-_rwwGT0fE73tSnV5kar_VTnvOm-/preview"
+                allow="autoplay; encrypted-media"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        From PINKIAN YOUTH ORG • Kuya Arven • Kuya Erwin
+    </div>
+
+</div>
+
+</body>
+</html>
